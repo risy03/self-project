@@ -85,8 +85,8 @@ menu = gg.choice({
 }, nil,
 '╔═══════════ ≪ ° 𝙕𝙮𝙙𝙓𝙞𝙚『𝙂𝙂』° ≫ ═══════════╗\n\n' ..
 '\t\t\tGame               : Need For Speed No Limits\n' ..
-'\t\t\tVersion            : 9.4.1\n' ..
-'\t\t\tExpire Date     : 16 August 2026\n' ..
+'\t\t\tVersion            : 9.5.0\n' ..
+'\t\t\tExpire Date     : 05 October 2026\n' ..
 '\t\t\tStatus              : FREE Version\n\n' ..
 '╚══════════════  ≪ °❈° ≫  ══════════════╝')
 
